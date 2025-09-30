@@ -1,0 +1,215 @@
+            .header {
+                height:55px;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                position: fixed;
+                left:0px;
+                right:8px;
+                height:60px;
+                top: 0px;
+                background-color: white;
+                border-bottom-width: 1px;
+                border-bottom-style: solid;
+                border-bottom-color: rgb(248, 248, 248) ;
+                z-index: 100;
+            }
+            .left-section {
+                display:flex;
+                width:150px;
+                align-items: center;
+                
+            }
+            .hamburger {
+            width: 20px;
+            margin-right: 29px;
+            margin-left: 24px;
+           }
+           .logo-youtube {
+            width: 80px;
+           }
+            .middle-section {
+                display: flex;
+                flex: 1;
+                margin-left:70px;
+                margin-right:30px;
+                max-width: 500px;
+                align-items: center;
+                
+            }
+            .searchbar {
+                flex:1;
+                height: 36px;
+                padding-left:10px;
+                font-size:16px;
+                border-width: 1px;
+                border-style: solid;
+                border-color:rgb(192, 192, 192);
+                border-radius:2px;
+                box-shadow: inset 0px 0px 1px rgb( 0,0,0,0.5)
+           }
+           .searchbar::placeholder {
+                font-family: Roboto, Arial, Helvetica, sans-serif;
+
+           }
+            .search-button {
+                height: 39px;
+                width: 66px; 
+                background-color: rgb(239, 241, 238);
+                border-width: 1px;
+                border-color: rgb(192, 192, 192);
+                border-style:solid;
+                border-radius:1px;
+                margin-left: -1px;
+                margin-right:10px;
+                position:relative;
+
+
+            }
+            .search-icon {
+                height:20px;
+            }
+            .search-button .tooltip , .voice-search .tooltip {
+               position: absolute;
+               background-color:gray;
+               color:white;
+               padding: 4px 8px;
+               border-radius: 2px;
+               font-size:12px;
+               bottom :-30px;
+               opacity:0;
+               transition: opacity 0.15s;
+               pointer-events: none;
+               white-space: nowrap;
+            }
+            .search-button:hover .tooltip,.voice-search:hover .tooltip  {
+               opacity: 1;
+               cursor: pointer;
+            }
+            .voice-search {
+                height: 40px;
+                width: 40px;
+                margin:top;
+                border-radius: 50%;
+                border-width:1px;
+                border-color:rgb(239, 241, 238); 
+                border-style: solid;
+            }
+            .search-button,.voice-search {
+               position: relative;
+               display:flex;
+               justify-content: center;
+               align-items: center;
+            }
+            
+            .right-section {
+                display:flex;
+                justify-content: space-between;
+                width: 250px;
+                align-items: center;
+           }
+           .upload-button-button {
+                height :40px ;
+                width : 40px;
+                background-color: white;
+                border: none;
+                padding-left: 2px;
+           }
+           .upload-button-apps {
+                height: 33px;
+                width:33px;
+                border:0px; 
+           }
+           .youtube-apps-button {
+                height :40px ;
+                width : 40px;
+                background-color: white;
+                border: none;
+
+           }
+           .youtube-apps {
+                height: 33px;
+                width:33px;
+                border:0px;
+
+           }
+           .bell-icon-button {
+                height :40px ;
+                width : 40px;
+                background-color: white;
+                border: none;
+                position: relative;
+           }
+           .notification-count {
+               position:absolute;
+               top:-2px;
+               right:-4px;
+               background-color: rgb(163, 19, 19);
+               color:white;
+               font-family : Roboto ,Arial;
+               font-size: 11px;
+               padding-right:6px;
+               padding-left: 6px;
+               padding-top:2px;
+               padding-bottom: 2px;
+               border-radius:50%;
+           }
+           .bell-icon {
+                height: 33px;
+                width:33px;
+                border:0px;
+
+           }
+           .channel-icon {
+                height :40px ;
+                width : 40px;
+                background-color: white;
+                border: none;
+                padding-right: 0px;
+           }
+           .main-channel {
+                height: 33px;
+                width:33px;
+                border:0px;
+                border-radius:50%;
+           }
+           .sidebar {
+               position: fixed;
+               background-color:rgb(255, 255, 255);
+               top: 60px;
+               left: 0;
+               bottom: 0;
+               width: 100px;
+
+               display: flex;
+               flex-direction: column;   /* stack buttons vertically */
+               align-items: center;      /* center them horizontally */
+               padding-top: 10px;
+               gap: 25px;   
+               z-index: 99;             /* space between each button */
+          }
+
+.sidebar button {
+    display: flex;
+    flex-direction: column;   /* icon on top, text below */
+    align-items: center;      /* center horizontally */
+    justify-content: center;
+    background-color:white;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+    color: black;
+    width: 100%;
+}
+.sidebar button:hover{
+     background-color: lightgray;
+     cursor: pointer;
+}
+
+.sidebar img {
+    height: 24px;
+    width: 24px;
+    margin-bottom: 5px;  /* spacing between icon and text */
+}
+
+           

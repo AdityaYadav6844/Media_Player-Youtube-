@@ -1,0 +1,48 @@
+
+    .video-tittle{
+        font-family: Arial;
+        font-size: 18px;
+        font-weight: bold;
+        width:300px;
+        line-height:24px;
+        margin-bottom: 05px;
+
+    }
+
+    p{
+        font-family: arial;
+        margin-top:0px;
+        margin-bottom:0px;
+    }
+    .video-stats{
+        font-family: Arial;
+        font-size: 14px;
+        color :grey;
+        line-height: 20px; 
+        margin-bottom: 0px;
+
+    }
+    .video-s{
+        font-family:Arial;
+        font-size: 14px;
+        color:grey;;
+    }
+    .apple-text{
+        font-size:14px;
+        background-color:#e34140;
+        color :white;
+        padding-top: 6px;
+        padding-bottom:6px;
+        padding-left:10px;
+        padding-right:10px;
+        width: 300px;
+    }
+    .shop{
+        
+        cursor: pointer;
+        color:rgb(34, 73, 248);
+    }
+    .shop:hover{
+        text-decoration: underline;
+        
+    }
